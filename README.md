@@ -13,7 +13,9 @@ Hago aplicaciones web (React, Node.js, NestJS) y programo PLCs.
 
 [![Demo del panel de operador: pantalla HORNO trabajando en automático, con el simulador a la derecha](assets/ipf-2602-demo.png)](https://marnvel.github.io/ipf-2602-demo/)
 
-Proyecto final IPF-2602. Es un horno Forno-Fornalha de seis sectores controlado por un **S7-1200** con panel **KTP700**. La demo web reproduce el panel en tamaño real (cinco pantallas, 23 avisos) y simula el tablero, el horno y el analizador de gases para poder probarlo todo desde el navegador.
+**Proyecto final del Grupo 2 (IPF-2602). Programa del PLC, HMI y demo web.**
+
+Es un horno Forno-Fornalha de seis sectores controlado por un **S7-1200** con panel **KTP700**. La demo web reproduce el panel en tamaño real (cinco pantallas, 23 avisos) y simula el tablero, el horno y el analizador de gases para poder probarlo todo desde el navegador.
 
 `TIA Portal V20` `Ladder` `WinCC` `Modbus TCP` `HTML/CSS/JS sin dependencias` `GitHub Pages`
 
